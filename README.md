@@ -38,6 +38,7 @@ Install the tools once, then prepare each project’s own environment and depend
 | 25 — HexHound | [25-hexhound](25-hexhound/) | Find magic numbers, patterns, and hidden text in firmware bytes, then patch safely |
 | 26 — HitRate | [26-hitrate](26-hitrate/) | Animated CPU cache simulator with hits, misses, evictions, and miss types |
 | 27 — FlagSight | [27-flagsight](27-flagsight/) | Webcam flag semaphore reader: arm poses become typed letters |
+| 28 — DitDah | [28-ditdah](28-ditdah/) | Spacebar Morse key with live decoding and AI replies in Morse |
 
 ## Project 01 — RockLook
 
@@ -213,3 +214,7 @@ An animated CPU cache simulator: addresses split into tag, set, and offset, land
 ## Project 27 — FlagSight
 
 A webcam flag-semaphore reader: MediaPipe Pose finds your shoulders and wrists, each arm snaps to one of 8 directions, and the pair becomes a letter you type by holding the pose, with space, numbers, delete, a pose chart, practice mode, and an animated demo. See the [FlagSight README](27-flagsight/README.md).
+
+## Project 28 — DitDah
+
+A spacebar Morse key: press lengths become dots and dashes, pauses become letters and words, the speed adapts to the tapper, a timeline shows every tap, and a local Ollama model replies in Morse with a blinking lamp and beeps. See the [DitDah README](28-ditdah/README.md).
