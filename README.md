@@ -37,6 +37,7 @@ Install the tools once, then prepare each project’s own environment and depend
 | 24 — PinPoint | [24-pinpoint](24-pinpoint/) | Ask hardware datasheets questions and get answers with page citations |
 | 25 — HexHound | [25-hexhound](25-hexhound/) | Find magic numbers, patterns, and hidden text in firmware bytes, then patch safely |
 | 26 — HitRate | [26-hitrate](26-hitrate/) | Animated CPU cache simulator with hits, misses, evictions, and miss types |
+| 27 — FlagSight | [27-flagsight](27-flagsight/) | Webcam flag semaphore reader: arm poses become typed letters |
 
 ## Project 01 — RockLook
 
@@ -208,3 +209,7 @@ A firmware sniffer: entropy map, magic numbers, repeated byte patterns, hidden p
 ## Project 26 — HitRate
 
 An animated CPU cache simulator: addresses split into tag, set, and offset, land in a direct-mapped or set-associative cache, and become hits, misses, or evictions, with LRU, FIFO, and random policies, six access patterns, miss types, and AMAT. See the [HitRate README](26-hitrate/README.md).
+
+## Project 27 — FlagSight
+
+A webcam flag-semaphore reader: MediaPipe Pose finds your shoulders and wrists, each arm snaps to one of 8 directions, and the pair becomes a letter you type by holding the pose, with space, numbers, delete, a pose chart, practice mode, and an animated demo. See the [FlagSight README](27-flagsight/README.md).
