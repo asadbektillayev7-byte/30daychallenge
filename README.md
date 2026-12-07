@@ -40,6 +40,7 @@ Install the tools once, then prepare each project’s own environment and depend
 | 27 — FlagSight | [27-flagsight](27-flagsight/) | Webcam flag semaphore reader: arm poses become typed letters |
 | 28 — DitDah | [28-ditdah](28-ditdah/) | Spacebar Morse key with live decoding and AI replies in Morse |
 | 29 — QuietEye | [29-quieteye](29-quieteye/) | Hands-free assistant: camera, vision AI, reply, and voice in a threaded pipeline |
+| 30 — PodDeck | [30-poddeck](30-poddeck/) | One home screen for all 30 projects: launch, test all, and watch the machine |
 
 ## Project 01 — RockLook
 
@@ -223,3 +224,7 @@ A spacebar Morse key: press lengths become dots and dashes, pauses become letter
 ## Project 29 — QuietEye
 
 An assistant you never type or talk to: open your mouth wide, and a four-stage threaded pipeline takes a photo, has moondream describe it, has qwen2.5:3b reply, and speaks the answer, with drop-oldest queues, stage timings, and the bottleneck shown live. See the [QuietEye README](29-quieteye/README.md).
+
+## Project 30 — PodDeck
+
+The finale: one home screen for the whole challenge. PodDeck discovers every project, shows it as a tile with its needs and test score, opens any project in its own Terminal window with its own environment, runs every self-test with one key, and shows CPU, memory, and Ollama status. See the [PodDeck README](30-poddeck/README.md).
