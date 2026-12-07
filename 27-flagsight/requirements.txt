@@ -1,0 +1,6 @@
+mediapipe==0.10.21
+sentencepiece==0.2.2
+jax==0.4.38
+jaxlib==0.4.38
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
