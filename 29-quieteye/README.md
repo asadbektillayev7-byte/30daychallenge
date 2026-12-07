@@ -4,7 +4,7 @@ An assistant you never type or talk to. Open your mouth wide for a moment, and Q
 
 New to Python? Start with the [general beginner guide](../BEGINNER_GUIDE.md). It explains installing tools, environments, Terminal commands, commits, and pushing work to GitHub.
 
-Inspired by [KMechanic/SilentAssistant](https://github.com/KMechanic/SilentAssistant), from the BuildCored card by Sharpvex. QuietEye is our own version with a mouth-open trigger, four threaded stages joined by drop-oldest queues, a live panel with stage lights, timings, dropped frames, and the bottleneck, short-term memory of past exchanges, auto mode, model warm-up, a photo mode, and a self-test.
+QuietEye comes with a mouth-open trigger, four threaded stages joined by drop-oldest queues, a live panel with stage lights, timings, dropped frames, and the bottleneck, short-term memory of past exchanges, auto mode, model warm-up, a photo mode, and a self-test.
 
 ![QuietEye: the vision step is the bottleneck, and the reply is ready](screenshot.png)
 

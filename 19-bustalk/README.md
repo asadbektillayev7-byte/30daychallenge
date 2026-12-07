@@ -4,7 +4,7 @@ Simulate how chips talk to each other and watch the signals animate. BusTalk sho
 
 New to Python? Start with the [general beginner guide](../BEGINNER_GUIDE.md). It explains installing tools, environments, Terminal commands, commits, and pushing work to GitHub.
 
-Inspired by [Asteria267/I2CPlayground](https://github.com/Asteria267/I2CPlayground). BusTalk is our own pygame version with three simulated chips, a live logic-analyzer timeline, a conversation log, and a self-test.
+BusTalk comes with three simulated chips, a live logic-analyzer timeline, a conversation log, and a self-test.
 
 ## What I2C is, in simple terms
 

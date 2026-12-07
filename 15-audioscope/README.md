@@ -4,7 +4,7 @@ See sound. AudioScope listens to your microphone, splits the sound into frequenc
 
 New to Python? Start with the [general beginner guide](../BEGINNER_GUIDE.md). It explains installing tools, environments, Terminal commands, commits, and pushing work to GitHub.
 
-Inspired by [Asteria267/AudioScope](https://github.com/Asteria267/AudioScope). This version uses `sounddevice` and `pygame`, the same libraries as [BreathClock](../06-breathclock/) and [KeyboardOscilloscope](../07-keyboardoscilloscope/), instead of PyAudio and matplotlib. It shows one bar view rather than three panels.
+AudioScope uses `sounddevice` and `pygame`, the same libraries as [BreathClock](../06-breathclock/) and [KeyboardOscilloscope](../07-keyboardoscilloscope/), and shows everything in one bar view.
 
 ## What it does
 

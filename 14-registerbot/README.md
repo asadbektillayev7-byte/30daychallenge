@@ -4,7 +4,7 @@ Build a tiny computer inside your computer. RegisterBot is a pretend CPU written
 
 New to Python? Start with the [general beginner guide](../BEGINNER_GUIDE.md). It explains installing tools, environments, Terminal commands, commits, and pushing work to GitHub.
 
-Inspired by [Botirsherov/RegisterBot](https://github.com/Botirsherov/RegisterBot). This version adds a working Ollama narrator, input checks, a step limit, and a Fibonacci program that also stops correctly when N is 1.
+RegisterBot includes an Ollama narrator, input checks, a step limit, and a Fibonacci program that also stops correctly when N is 1.
 
 ## What it simulates
 

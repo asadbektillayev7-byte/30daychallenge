@@ -4,7 +4,7 @@ Ask questions about hardware datasheets and get short answers **with the exact p
 
 New to Python? Start with the [general beginner guide](../BEGINNER_GUIDE.md). It explains installing tools, environments, Terminal commands, commits, and pushing work to GitHub.
 
-Inspired by [KMechanic/HardwareTA](https://github.com/KMechanic/HardwareTA). PinPoint is our own version with BM25 search written from scratch, section-aware chunking, page citations, a page cache, a search-only mode, a fictional demo datasheet, and a self-test.
+PinPoint comes with BM25 search written from scratch, section-aware chunking, page citations, a page cache, a search-only mode, a fictional demo datasheet, and a self-test.
 
 ## Example
 

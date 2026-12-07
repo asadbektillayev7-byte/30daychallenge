@@ -4,7 +4,7 @@ Your webcam guesses how far away everything is and paints it like a thermal came
 
 New to Python? Start with the [general beginner guide](../BEGINNER_GUIDE.md). It explains installing tools, environments, Terminal commands, commits, and pushing work to GitHub.
 
-Inspired by [Asteria267/DepthMapper](https://github.com/Asteria267/DepthMapper). That version runs MiDaS through PyTorch with a matplotlib dashboard. DepthPaint runs the small official MiDaS model through OpenCV, so it only needs OpenCV and NumPy, and adds a thermal-camera look.
+DepthPaint runs the small official MiDaS model through OpenCV, so it only needs OpenCV and NumPy, and paints depth with a thermal-camera look.
 
 ## What the AI does
 
@@ -119,7 +119,7 @@ Closing the window also quits. Click the window first if keys do nothing.
 
 ## Speed and limits
 
-On a MacBook Air CPU, DepthPaint runs at about **2 to 3 frames per second**, because the neural network runs for every frame. The original DepthMapper notes the same kind of lag. Smoothing blends each new frame with the previous one, so the picture flickers less but trails slightly when you move fast.
+On a MacBook Air CPU, DepthPaint runs at about **2 to 3 frames per second**, because the neural network runs for every frame. Smoothing blends each new frame with the previous one, so the picture flickers less but trails slightly when you move fast.
 
 Other limits:
 

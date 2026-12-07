@@ -4,7 +4,7 @@ Send a signal over your network and watch it arrive on an oscilloscope. One prog
 
 New to Python? Start with the [general beginner guide](../BEGINNER_GUIDE.md). It explains installing tools, environments, Terminal commands, commits, and pushing work to GitHub.
 
-Inspired by the BuildCored **UDPOscilloscope** project card by Abdulboriy. WaveCast is our own pygame version with five wave shapes plus the microphone, a trigger, time and height zoom, flying packet animation, loss and delay counters, fake packet loss, and a self-test.
+WaveCast comes with five wave shapes plus the microphone, a trigger, time and height zoom, flying packet animation, loss and delay counters, fake packet loss, and a self-test.
 
 ![WaveCast scope](screenshot.png)
 

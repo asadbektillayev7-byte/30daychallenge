@@ -4,7 +4,7 @@ Talk to your computer with your arms. FlagSight watches you through the webcam, 
 
 New to Python? Start with the [general beginner guide](../BEGINNER_GUIDE.md). It explains installing tools, environments, Terminal commands, commits, and pushing work to GitHub.
 
-Inspired by the BuildCored **SignalFlags** project card by Asteria ([Asteria267/signalFlags](https://github.com/Asteria267/signalFlags)). The original trains machine-learning models on hand landmarks; FlagSight is our own version that reads the **whole arm** with MediaPipe Pose and decodes the real semaphore table with geometry, so it needs no training. It adds hold-to-type, double letters, space, numbers, delete, a cheat sheet, a practice mode, an animated demo, and a self-test.
+FlagSight reads the **whole arm** with MediaPipe Pose and decodes the real semaphore table with geometry, so it needs no training. It comes with hold-to-type, double letters, space, numbers, delete, a cheat sheet, a practice mode, an animated demo, and a self-test.
 
 ![FlagSight demo spelling HELLO WORLD](screenshot.png)
 

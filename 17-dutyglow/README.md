@@ -4,7 +4,7 @@ Slide a control, watch a square wave change, and see a virtual LED dim. DutyGlow
 
 New to Python? Start with the [general beginner guide](../BEGINNER_GUIDE.md). It explains installing tools, environments, Terminal commands, commits, and pushing work to GitHub.
 
-Inspired by [PWMSimulator](https://github.com/adhamollanazarov-cmyk/BuildCored_Orcas). That version is a matplotlib window with two channels. DutyGlow is a pygame window with one channel, plus a slow-motion mode where the LED really blinks and a breathe mode where it fades by itself.
+DutyGlow is a pygame window with one PWM channel, a slow-motion mode where the LED really blinks, and a breathe mode where it fades by itself.
 
 ## What PWM is
 

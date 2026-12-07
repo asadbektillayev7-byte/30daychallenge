@@ -4,7 +4,7 @@ Tap Morse code on the spacebar and watch it decode live. Short presses are dots,
 
 New to Python? Start with the [general beginner guide](../BEGINNER_GUIDE.md). It explains installing tools, environments, Terminal commands, commits, and pushing work to GitHub.
 
-Inspired by [KMechanic/MorseDecoder](https://github.com/KMechanic/MorseDecoder), from the BuildCored card by Sharpvex. DitDah is our own pygame version: the keypress is read inside its own window, so no Accessibility permission is needed. It adds speed learning from two groups of taps, a live timeline, a hold meter, a code table that shows possible letters, beeps, a Morse playback lamp, an echo mode, a demo tapper, and a self-test.
+DitDah reads the keypress inside its own window, so no Accessibility permission is needed. It comes with speed learning from two groups of taps, a live timeline, a hold meter, a code table that shows possible letters, beeps, a Morse playback lamp, an echo mode, a demo tapper, and a self-test.
 
 ![DitDah after the demo, playing SOS HELLO back](screenshot.png)
 

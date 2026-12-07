@@ -4,7 +4,7 @@ Load a firmware file and sniff out what is hidden in its raw bytes: magic number
 
 New to Python? Start with the [general beginner guide](../BEGINNER_GUIDE.md). It explains installing tools, environments, Terminal commands, commits, and pushing work to GitHub.
 
-Inspired by the BuildCored **FirmwarePatcher** project card by Adham. HexHound is our own version with pattern and magic-number search, entropy mapping, string hunting with risk flags, ARM and CRC detection, safe same-length patching with automatic CRC repair, a demo firmware generator, AI notes, and a self-test.
+HexHound comes with pattern and magic-number search, entropy mapping, string hunting with risk flags, ARM and CRC detection, safe same-length patching with automatic CRC repair, a demo firmware generator, AI notes, and a self-test.
 
 ## Example
 

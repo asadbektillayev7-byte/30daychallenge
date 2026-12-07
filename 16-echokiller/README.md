@@ -4,7 +4,7 @@ Record your voice, add an echo to it, then build a filter that removes the echo.
 
 New to Python? Start with the [general beginner guide](../BEGINNER_GUIDE.md). It explains installing tools, environments, Terminal commands, commits, and pushing work to GitHub.
 
-Inspired by [kenken531/EchoKiller](https://github.com/kenken531/EchoKiller). That version solves a large Wiener filter and runs an adaptive LMS filter. This version is smaller: it finds the echo with autocorrelation and removes it with a two-tap FIR filter, so every step is easy to follow.
+EchoKiller keeps every step easy to follow: it finds the echo with autocorrelation and removes it with a two-tap FIR filter.
 
 ## What it does
 

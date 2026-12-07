@@ -4,7 +4,7 @@ Point your webcam at a colored object, click it once, and HueHunter tracks it li
 
 New to Python? Start with the [general beginner guide](../BEGINNER_GUIDE.md). It explains installing tools, environments, Terminal commands, commits, and pushing work to GitHub.
 
-Inspired by [Botirsherov/ObjectFollower](https://github.com/Botirsherov/ObjectFollower). HueHunter is our own OpenCV version with click-to-pick color, red hue wrap-around, smoothing, prediction when the object hides, steering output, a mask view, a demo scene, and a self-test.
+HueHunter comes with click-to-pick color, red hue wrap-around, smoothing, prediction when the object hides, steering output, a mask view, a demo scene, and a self-test.
 
 ![HueHunter tracking a ball](screenshot.png)
 

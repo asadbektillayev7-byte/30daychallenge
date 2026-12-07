@@ -4,7 +4,7 @@ Draw a circuit on paper, take a photo, and let a **local AI** read it. SketchNet
 
 New to Python? Start with the [general beginner guide](../BEGINNER_GUIDE.md). It explains installing tools, environments, Terminal commands, commits, and pushing work to GitHub.
 
-Inspired by the BuildCored **CircuitWhisperer** project card by Mehribon. SketchNet is our own version with a local Ollama vision model, a real circuit solver, a rectangle redraw of simple loops, LED warnings, a fix-it-yourself JSON step, a built-in demo drawing, and a self-test.
+SketchNet comes with a local Ollama vision model, a real circuit solver, a rectangle redraw of simple loops, LED warnings, a fix-it-yourself JSON step, a built-in demo drawing, and a self-test.
 
 ![SketchNet reading a hand-drawn circuit](screenshot.png)
 

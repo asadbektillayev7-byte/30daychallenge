@@ -4,7 +4,7 @@ Turn your laptop into a live sensor dashboard. SenseDeck reads the **microphone,
 
 New to Python? Start with the [general beginner guide](../BEGINNER_GUIDE.md). It explains installing tools, environments, Terminal commands, commits, and pushing work to GitHub.
 
-Inspired by [KMechanic/SensorLogger](https://github.com/KMechanic/SensorLogger). SenseDeck is our own pygame version with four live panels, alert lines, min/avg/max stats, CSV recording, a demo mode with fake sensors, and a self-test.
+SenseDeck comes with four live panels, alert lines, min/avg/max stats, CSV recording, a demo mode with fake sensors, and a self-test.
 
 ![SenseDeck dashboard](screenshot.png)
 

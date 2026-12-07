@@ -4,7 +4,7 @@ Simulate a CPU memory cache and watch it work. Memory addresses stream into a sm
 
 New to Python? Start with the [general beginner guide](../BEGINNER_GUIDE.md). It explains installing tools, environments, Terminal commands, commits, and pushing work to GitHub.
 
-Inspired by [KMechanic/CacheSim](https://github.com/KMechanic/CacheSim). HitRate is our own pygame version with live address bits, a cache grid with age bars, three replacement policies, six access patterns, miss-type classification, AMAT, a comparison table, and a self-test.
+HitRate comes with live address bits, a cache grid with age bars, three replacement policies, six access patterns, miss-type classification, AMAT, a comparison table, and a self-test.
 
 ![HitRate running the sequential pattern](screenshot.png)
 

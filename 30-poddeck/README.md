@@ -6,7 +6,7 @@ A group of orcas is called a **pod**. This is the pod's deck.
 
 New to Python? Start with the [general beginner guide](../BEGINNER_GUIDE.md). It explains installing tools, environments, Terminal commands, commits, and pushing work to GitHub.
 
-Inspired by the BuildCored **OrcaOS** card by Abdulatif ([Botirsherov/OrcaOS](https://github.com/Botirsherov/OrcaOS)): combine the best of 30 days into one personal OS. PodDeck is our own version: instead of rewriting the projects into one program, it **discovers** them, launches each one in its own environment, and checks their health, so every project keeps working on its own and the deck grows by itself.
+PodDeck brings the best of 30 days into one personal home screen. Instead of rewriting the projects into one program, it **discovers** them, launches each one in its own environment, and checks their health, so every project keeps working on its own and the deck grows by itself.
 
 ![PodDeck: all 30 days, 14 of 14 tests passing](screenshot.png)
 

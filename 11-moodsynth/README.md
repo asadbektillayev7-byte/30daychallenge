@@ -212,5 +212,3 @@ This is a Python learning prototype rather than a guaranteed real-time audio sys
 ## Learning and implementation
 
 Built with AI guidance: structured model output, validating numeric settings, harmonic synthesis, stereo mixing, stateful filtering, feedback delays, audio callbacks, thread-safe parameter handoff, crossfading, and WAV export.
-
-The advanced code was written separately while studying the feature set of [kenken531's MoodSynth](https://github.com/kenken531/MoodSynth). Its local-model interpretation and procedural-audio approach informed the exercise. This repository's implementation and controls differ.
