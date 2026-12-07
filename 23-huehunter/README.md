@@ -180,4 +180,4 @@ Edit these near the top of `main.py`, save, and rerun:
 
 ## What I practiced
 
-Built with AI assistance: HSV color space, averaging hues on a circle, thresholding with `inRange`, handling red's hue wrap-around, morphology to clean masks, contours and image moments, roundness and solidity, exponential smoothing, velocity, predicting a hidden object, turning position error into steering commands, mouse and keyboard events in OpenCV, a synthetic demo scene, and a self-test on generated images.
+HSV color space, averaging hues on a circle, thresholding with `inRange`, handling red's hue wrap-around, morphology to clean masks, contours and image moments, roundness and solidity, exponential smoothing, velocity, predicting a hidden object, turning position error into steering commands, mouse and keyboard events in OpenCV, a synthetic demo scene, and a self-test on generated images.

@@ -171,4 +171,4 @@ Edit these near the top of `main.py`, save, and rerun:
 
 ## What I practiced
 
-Built with AI assistance: reading a microphone stream in a callback, RMS and decibels, reading a webcam in a background thread, image brightness, CPU and network counters with psutil, why sampling too fast gives fake zeros, rolling history with `deque`, live line graphs in pygame, alert thresholds, writing CSV logs, a demo mode with fake sensors, and a self-test that works without hardware.
+Reading a microphone stream in a callback, RMS and decibels, reading a webcam in a background thread, image brightness, CPU and network counters with psutil, why sampling too fast gives fake zeros, rolling history with `deque`, live line graphs in pygame, alert thresholds, writing CSV logs, a demo mode with fake sensors, and a self-test that works without hardware.

@@ -186,4 +186,4 @@ Edit these near the top of `main.py`, save, and rerun:
 
 ## What I practiced
 
-Built with AI assistance: Retrieval-Augmented Generation, extracting text from PDFs with pypdf, caching with file hashes, splitting text into overlapping chunks while tracking pages and section headings, tokenizing with stop words, plurals, and synonyms, writing BM25 search from scratch, building a prompt with numbered sources, streaming answers from the Ollama API, checking which sources the AI cited, refusing to answer without evidence, a terminal chat with rich, and a self-test that checks search quality without the AI.
+Retrieval-Augmented Generation, extracting text from PDFs with pypdf, caching with file hashes, splitting text into overlapping chunks while tracking pages and section headings, tokenizing with stop words, plurals, and synonyms, writing BM25 search from scratch, building a prompt with numbered sources, streaming answers from the Ollama API, checking which sources the AI cited, refusing to answer without evidence, a terminal chat with rich, and a self-test that checks search quality without the AI.

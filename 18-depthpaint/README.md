@@ -165,6 +165,6 @@ Edit these near the top of `main.py`, save, and rerun:
 
 ## What I practiced
 
-Built with AI assistance: running a pretrained neural network with OpenCV's DNN module, preparing images for a model with resizing and normalization, monocular depth estimation, percentile stretching, building a custom color palette and applying it with a lookup table, local contrast with CLAHE, mixing two signals into one picture, finding the nearest object with contours, smoothing between frames, and mouse and keyboard input in OpenCV.
+Running a pretrained neural network with OpenCV's DNN module, preparing images for a model with resizing and normalization, monocular depth estimation, percentile stretching, building a custom color palette and applying it with a lookup table, local contrast with CLAHE, mixing two signals into one picture, finding the nearest object with contours, smoothing between frames, and mouse and keyboard input in OpenCV.
 
 MiDaS was created by Intel ISL researchers and was not trained by this project.

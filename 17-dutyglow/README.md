@@ -152,4 +152,4 @@ Edit these near the top of `main.py`, save, and rerun:
 
 ## What I practiced
 
-Built with AI assistance: duty cycle, period, and frequency; why average voltage equals VCC × duty cycle; proving that formula by simulation; persistence of vision; mapping values to screen coordinates; drawing a square wave as a list of corner points; mouse dragging and keyboard input in pygame; transparent glow effects; and a self-test that checks the math without a window.
+Duty cycle, period, and frequency; why average voltage equals VCC × duty cycle; proving that formula by simulation; persistence of vision; mapping values to screen coordinates; drawing a square wave as a list of corner points; mouse dragging and keyboard input in pygame; transparent glow effects; and a self-test that checks the math without a window.

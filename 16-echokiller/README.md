@@ -194,4 +194,4 @@ Edit these near the top of `main.py`, save, and rerun:
 
 ## What I practiced
 
-Built with AI assistance: recording and playing audio with sounddevice, simulating a feedback echo, autocorrelation computed with the FFT, least-squares estimation of the echo loudness, designing an FIR filter from its taps, filtering by convolution, measuring results in dB, writing WAV files with Python's `wave` module, and plotting with matplotlib.
+Recording and playing audio with sounddevice, simulating a feedback echo, autocorrelation computed with the FFT, least-squares estimation of the echo loudness, designing an FIR filter from its taps, filtering by convolution, measuring results in dB, writing WAV files with Python's `wave` module, and plotting with matplotlib.

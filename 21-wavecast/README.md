@@ -212,4 +212,4 @@ Edit these near the top of `main.py`, save, and rerun both programs:
 
 ## What I practiced
 
-Built with AI assistance: UDP sockets for sending and receiving, packing numbers into bytes with `struct`, packet headers and magic labels, sequence numbers for detecting lost and late packets, measuring network delay, running a receiver in a background thread with a lock, generating sine, square, saw, and triangle waves, oscilloscope triggering, measuring frequency from zero crossings, drawing a scope grid and trace in pygame, and a self-test that sends a real packet through localhost.
+UDP sockets for sending and receiving, packing numbers into bytes with `struct`, packet headers and magic labels, sequence numbers for detecting lost and late packets, measuring network delay, running a receiver in a background thread with a lock, generating sine, square, saw, and triangle waves, oscilloscope triggering, measuring frequency from zero crossings, drawing a scope grid and trace in pygame, and a self-test that sends a real packet through localhost.

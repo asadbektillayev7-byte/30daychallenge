@@ -201,4 +201,4 @@ Edit these near the top of `main.py`, save, and rerun:
 
 ## What I practiced
 
-Built with AI assistance: the I2C protocol, addresses and the read/write bit, ACK and NACK, START, STOP, and repeated START, registers inside chips, turning bytes into bits with bit shifting, decoding bits back into bytes, drawing a logic-analyzer timeline, animating data along a wire, queuing actions, and a self-test that checks protocol rules without a window.
+The I2C protocol, addresses and the read/write bit, ACK and NACK, START, STOP, and repeated START, registers inside chips, turning bytes into bits with bit shifting, decoding bits back into bytes, drawing a logic-analyzer timeline, animating data along a wire, queuing actions, and a self-test that checks protocol rules without a window.

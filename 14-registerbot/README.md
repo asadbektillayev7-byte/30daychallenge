@@ -213,6 +213,6 @@ Input is limited to 0–20 so runs stay short and results stay readable. If a pr
 
 ## What I practiced
 
-Built with AI assistance: modeling CPU state with a class, an ALU function, decoding instructions, the fetch-decode-execute loop, loops built from compare-and-jump, input validation, `argparse`, Rich tables, and calling a local Ollama model with Python's standard library.
+Modeling CPU state with a class, an ALU function, decoding instructions, the fetch-decode-execute loop, loops built from compare-and-jump, input validation, `argparse`, Rich tables, and calling a local Ollama model with Python's standard library.
 
 **Bonus challenge:** add a `DIV` instruction to the ALU, or write a third program that adds the numbers from 1 to N.

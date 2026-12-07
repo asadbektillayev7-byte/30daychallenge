@@ -183,6 +183,6 @@ This client does not implement process-group cleanup for commands that launch ad
 
 ## What I practiced and checked
 
-Built with AI guidance: subprocess execution, exit codes, capturing output, JSON requests, streamed local-model replies, and checking a suggested fix by rerunning the program.
+Subprocess execution, exit codes, capturing output, JSON requests, streamed local-model replies, and checking a suggested fix by rerunning the program.
 
 The builder reported that the app works. Documentation checks cover Python syntax, help/exit controls, and command success/failure handling. Model accuracy and every possible child command are not guaranteed.

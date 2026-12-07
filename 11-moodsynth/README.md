@@ -211,4 +211,4 @@ This is a Python learning prototype rather than a guaranteed real-time audio sys
 
 ## Learning and implementation
 
-Built with AI guidance: structured model output, validating numeric settings, harmonic synthesis, stereo mixing, stateful filtering, feedback delays, audio callbacks, thread-safe parameter handoff, crossfading, and WAV export.
+Structured model output, validating numeric settings, harmonic synthesis, stereo mixing, stateful filtering, feedback delays, audio callbacks, thread-safe parameter handoff, crossfading, and WAV export.

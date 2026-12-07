@@ -212,4 +212,4 @@ Edit these near the top of `main.py`, save, and rerun:
 
 ## What I practiced
 
-Built with AI assistance: sending images to a local vision model through the Ollama API, writing a prompt that asks for JSON, pulling JSON out of a messy reply, cleaning AI output, reading values like `4.7k` and `2k2` with regular expressions, nodes and netlists, SPICE format, modified nodal analysis with numpy, modelling LEDs, diodes, capacitors, and switches, detecting a single loop in a graph, drawing schematic symbols with OpenCV, and a self-test that checks the physics without the AI.
+Sending images to a local vision model through the Ollama API, writing a prompt that asks for JSON, pulling JSON out of a messy reply, cleaning AI output, reading values like `4.7k` and `2k2` with regular expressions, nodes and netlists, SPICE format, modified nodal analysis with numpy, modelling LEDs, diodes, capacitors, and switches, detecting a single loop in a graph, drawing schematic symbols with OpenCV, and a self-test that checks the physics without the AI.

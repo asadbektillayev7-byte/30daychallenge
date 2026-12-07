@@ -212,4 +212,4 @@ Edit these near the top of `main.py`, save, and rerun:
 
 ## What I practiced
 
-Built with AI assistance: reading binary files, hexadecimal, little-endian numbers with `struct`, Shannon entropy, searching for repeated byte patterns, magic numbers and file signatures, printable string hunting with regular expressions, the ARM Cortex-M vector table, CRC32 checksums with `zlib`, safe patching that keeps lengths and checksums correct, generating a realistic test firmware, a colored hex dump with rich, AI explanations from a scan summary, and a self-test.
+Reading binary files, hexadecimal, little-endian numbers with `struct`, Shannon entropy, searching for repeated byte patterns, magic numbers and file signatures, printable string hunting with regular expressions, the ARM Cortex-M vector table, CRC32 checksums with `zlib`, safe patching that keeps lengths and checksums correct, generating a realistic test firmware, a colored hex dump with rich, AI explanations from a scan summary, and a self-test.

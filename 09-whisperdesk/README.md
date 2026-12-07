@@ -120,4 +120,4 @@ A Hugging Face account token is optional for this public-model setup. If you cho
 
 ## What I practiced
 
-Microphone recording, NumPy audio arrays, local model loading, iterating over transcription segments, command-line interaction, and handling errors. The project was built with AI guidance and is intended for learning and experimentation.
+Microphone recording, NumPy audio arrays, local model loading, iterating over transcription segments, command-line interaction, and handling errors. The project is intended for learning and experimentation.

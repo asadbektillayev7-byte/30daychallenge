@@ -150,4 +150,4 @@ If setup fails, share the exact command and complete Terminal error when asking 
 - Streaming a response line by line.
 - Storing and trimming conversation history.
 - Handling commands and connection errors.
-- Building with AI guidance, then running and checking the result locally.
+- Running and checking the result locally.

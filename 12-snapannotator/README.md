@@ -159,4 +159,4 @@ Edit `main.py`, save with **⌘S**, stop the running app, and restart it.
 
 ## What I practiced
 
-Built with AI assistance: reading webcam frames, using a pretrained detector, extracting boxes and scores, drawing annotations, handling window controls, and resolving package compatibility. YOLOv8n is an existing Ultralytics model; it was not trained by this project.
+Reading webcam frames, using a pretrained detector, extracting boxes and scores, drawing annotations, handling window controls, and resolving package compatibility. YOLOv8n is an existing Ultralytics model; it was not trained by this project.

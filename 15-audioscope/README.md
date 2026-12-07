@@ -178,4 +178,4 @@ The falling speeds of the bars and peak markers are the numbers 2.5 and 0.6 in t
 
 ## What I practiced
 
-Built with AI assistance: reading live microphone audio on a background callback, a queue that drops old chunks instead of lagging, Hann windowing, the FFT with `numpy.fft.rfft`, decibels, logarithmic frequency bands, smoothing and peak hold, note math with logarithms, parabolic interpolation, drawing with pygame, and a self-test that checks the math with known tones.
+Reading live microphone audio on a background callback, a queue that drops old chunks instead of lagging, Hann windowing, the FFT with `numpy.fft.rfft`, decibels, logarithmic frequency bands, smoothing and peak hold, note math with logarithms, parabolic interpolation, drawing with pygame, and a self-test that checks the math with known tones.

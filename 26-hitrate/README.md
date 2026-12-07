@@ -236,4 +236,4 @@ Edit these near the top of `main.py`, save, and rerun:
 
 ## What I practiced
 
-Built with AI assistance: memory hierarchy, cache blocks, splitting addresses into tag, index, and offset with bit operations, direct-mapped, set-associative, and fully associative caches, LRU, FIFO, and random replacement, classifying compulsory, capacity, and conflict misses with a shadow cache, AMAT, spatial and temporal locality, why row order beats column order, drawing a live cache grid in pygame, and a self-test with exact expected hit rates.
+Memory hierarchy, cache blocks, splitting addresses into tag, index, and offset with bit operations, direct-mapped, set-associative, and fully associative caches, LRU, FIFO, and random replacement, classifying compulsory, capacity, and conflict misses with a shadow cache, AMAT, spatial and temporal locality, why row order beats column order, drawing a live cache grid in pygame, and a self-test with exact expected hit rates.

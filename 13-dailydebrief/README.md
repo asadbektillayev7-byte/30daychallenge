@@ -207,4 +207,4 @@ The program exits on completion; use Control+C to interrupt a long-running reque
 
 Edit `MODEL`, `MAX_COMMITS`, `MAX_FILES_PER_COMMIT`, or `MAX_CONTEXT_CHARS` in `main.py`, save, and rerun. Changing a model requires downloading that tag first; larger models use more resources.
 
-Built with AI assistance: subprocess calls, Git metadata parsing, `Counter`, request-size limits, structured local-model output, validation, error handling, and `argparse`. The statistics are computed by Python; the prose is model-generated and still needs review.
+Subprocess calls, Git metadata parsing, `Counter`, request-size limits, structured local-model output, validation, error handling, and `argparse`. The statistics are computed by Python; the prose is model-generated and still needs review.
