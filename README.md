@@ -36,6 +36,7 @@ Install the tools once, then prepare each project’s own environment and depend
 | 23 — HueHunter | [23-huehunter](23-huehunter/) | Click a colored object and track it live with trail, prediction, and steering |
 | 24 — PinPoint | [24-pinpoint](24-pinpoint/) | Ask hardware datasheets questions and get answers with page citations |
 | 25 — HexHound | [25-hexhound](25-hexhound/) | Find magic numbers, patterns, and hidden text in firmware bytes, then patch safely |
+| 26 — HitRate | [26-hitrate](26-hitrate/) | Animated CPU cache simulator with hits, misses, evictions, and miss types |
 
 ## Project 01 — RockLook
 
@@ -203,3 +204,7 @@ Datasheet question answering with RAG: BM25 search finds the right passages in y
 ## Project 25 — HexHound
 
 A firmware sniffer: entropy map, magic numbers, repeated byte patterns, hidden passwords and URLs, ARM vector table and CRC32 checks, AI notes, and same-length patching that repairs the checksum. See the [HexHound README](25-hexhound/README.md).
+
+## Project 26 — HitRate
+
+An animated CPU cache simulator: addresses split into tag, set, and offset, land in a direct-mapped or set-associative cache, and become hits, misses, or evictions, with LRU, FIFO, and random policies, six access patterns, miss types, and AMAT. See the [HitRate README](26-hitrate/README.md).
