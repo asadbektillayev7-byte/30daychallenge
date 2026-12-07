@@ -39,6 +39,7 @@ Install the tools once, then prepare each project’s own environment and depend
 | 26 — HitRate | [26-hitrate](26-hitrate/) | Animated CPU cache simulator with hits, misses, evictions, and miss types |
 | 27 — FlagSight | [27-flagsight](27-flagsight/) | Webcam flag semaphore reader: arm poses become typed letters |
 | 28 — DitDah | [28-ditdah](28-ditdah/) | Spacebar Morse key with live decoding and AI replies in Morse |
+| 29 — QuietEye | [29-quieteye](29-quieteye/) | Hands-free assistant: camera, vision AI, reply, and voice in a threaded pipeline |
 
 ## Project 01 — RockLook
 
@@ -218,3 +219,7 @@ A webcam flag-semaphore reader: MediaPipe Pose finds your shoulders and wrists, 
 ## Project 28 — DitDah
 
 A spacebar Morse key: press lengths become dots and dashes, pauses become letters and words, the speed adapts to the tapper, a timeline shows every tap, and a local Ollama model replies in Morse with a blinking lamp and beeps. See the [DitDah README](28-ditdah/README.md).
+
+## Project 29 — QuietEye
+
+An assistant you never type or talk to: open your mouth wide, and a four-stage threaded pipeline takes a photo, has moondream describe it, has qwen2.5:3b reply, and speaks the answer, with drop-oldest queues, stage timings, and the bottleneck shown live. See the [QuietEye README](29-quieteye/README.md).
